@@ -11,6 +11,12 @@
     "key": "112233",
     "expirydate": "31-12-2027",
     "Allowoffline": true
+  },
+  {
+    "device_id": "ded28c906b8fa6b3",
+    "key": "lopez",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true
   }
 
 ]
